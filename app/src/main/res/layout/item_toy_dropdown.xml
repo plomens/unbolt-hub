@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<com.google.android.material.textfield.TextInputLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/toy_dropdown_layout"
+    style="@style/Widget.UnboltHub.TextInputLayout.Exposed"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:boxStrokeColor="@color/input_stroke">
+
+    <com.google.android.material.textfield.MaterialAutoCompleteTextView
+        android:id="@+id/toy_dropdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="none"
+        android:minHeight="@dimen/touch_target" />
+</com.google.android.material.textfield.TextInputLayout>

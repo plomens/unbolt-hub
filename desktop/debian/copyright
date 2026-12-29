@@ -1,0 +1,22 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: unbolt-hub
+Source: https://codeberg.org/getbacktoyahroots/unbolt-hub
+
+Files: *
+Copyright: 2026 Unbolt Lab <unbolt@getyahrootback.com>
+License: GPL-3.0-or-later
+ This program is free software: you can redistribute it and/or modify it under
+ the terms of the GNU General Public License as published by the Free Software
+ Foundation, version 3 only.
+ .
+ This program is distributed in the hope that it will be useful, but WITHOUT ANY
+ WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+ PARTICULAR PURPOSE. See the GNU General Public License for more details.
+ .
+ On Debian systems the full text is in /usr/share/common-licenses/GPL-3.
+
+Files: vendor/qrcode/*
+Copyright: 2006-2022 Lincoln Loop <info@lincolnloop.com> and contributors
+License: BSD-3-clause
+ Vendored QR encoder, used unmodified. Full text ships in
+ /usr/lib/unbolt/vendor/qrcode/LICENSE.

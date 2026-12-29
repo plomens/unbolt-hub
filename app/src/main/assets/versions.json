@@ -1,0 +1,231 @@
+{
+  "schema": 3,
+  "ecosystemApi": 1,
+  "channel": "stable",
+  "channels": [
+    "stable"
+  ],
+  "updated": "2026-12-28T03:19:40Z",
+  "tools": {
+    "unbolt-hub": {
+      "version": "0.19.46",
+      "notes": "Unbolt One update: Hub gets a Samsung BL unlock checker at the top of More (read-only toolsfv / CVE-2026-25302 verdict for the phone, safety rails and next steps) and the desktop Home tab mirrors the current live site (Samsung BL unlock page, checker, One UI 8.5 banner, mobile layout fixes). Hub 0.19.45; desktop 3.4.102.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
+      "desktopVersion": "3.4.102",
+      "whatsNew": [
+        "Samsung BL unlock checker at the top of More: read-only toolsfv (CVE-2026-25302) verdict for the phone (verified target, confirmed build, candidate, patched, ruled out, not applicable, unverified or already unlocked) with safety rails and next steps.",
+        "Desktop Home tab mirrors the latest live site again (Samsung BL unlock device tiers, exploit checker, After-unlock / Mainpipe funnel, mobile layout fixes).",
+        "Shared 1400 ms family splash (accent ring and bolt, UNBOLT wordmark, product name, Unbolt One Suite progress) on first launch.",
+        "Tutorial now opens once ever (legacy per-version stamp migrates to tutorial_seen_once); reopen via the ? button.",
+        "Light and dark mode fixed on every page - toolbar titles, pills and menus stay readable in both.",
+        "Launcher icon chips and theme presets match the new icon set.",
+        "Status bar no longer clips page content.",
+        "The embedded site is the verified build, with working downloads."
+      ],
+      "apk": "downloads/UnboltHub-0.19.46-release.apk",
+      "apkVersion": "0.19.46",
+      "apkSize": 28598955,
+      "apkSha256": "d26c6cb02b5e1fe1f6ee0bbfeb4f9e9aa0aa65373643e8b264a1bf3c02244b4f",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+      "deb": "/downloads/hub-qt_3.4.102_all.deb",
+      "debSize": 19184710,
+      "debSha256": "d8e7c394ce67c45a4d75b31821b6c73c8e6f20d803959fc12e85b8e3ee16dcb4",
+      "exe": "/downloads/UnboltHub-setup.exe",
+      "exeSize": 180115424,
+      "exeSha256": "389042511097a2784e78ee6ac0a7c39211706784500906a9443095c999030836"
+    },
+    "rootforge": {
+      "version": "3.4.112",
+      "notes": "Unbolt Forge 3.4.124: test any connected Samsung phone for the CVE-2026-25302 toolsfv vulnerability with a live verdict, safety rails and step-by-step guidance, then walk the verified Fold 6 unlock (SM-F956B on F956BXXS4DZI1: payload check/build, partition backup, OEM toggle, verified toolsfv write, Maintenance mode, unlock verify and restore). Also builds custom AnyKernel3 kernel zips from inside Forge through Mainpipe (GitHub Actions compile + download). Includes BootPatcher (root init_boot + patch future AP/BL updates) and universal root options.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
+      "desktopVersion": "3.4.124",
+      "whatsNew": [
+        "Samsung toolsfv check for any connected Samsung phone: read-only test against the 52-build offline bootloader scan (verdict, matched build scan, bootloader/lock state, safety rails and next steps).",
+        "Verified Fold 6 guided unlock stays wired to the same test result for SM-F956B on F956BXXS4DZI1; other confirmed/candidate builds get the smoke-test guidance instead of blind writes.",
+        "Mainpipe AnyKernel3 builder inside Forge: choose a verified phone, firmware, root manager and modules, compiled by GitHub Actions and downloaded as a flashable zip (SM-F956B F956BXXU2BYD9 verified in the catalogue).",
+        "Fold 6 unlock walkthrough: live state + nine guided steps for SM-F956B on F956BXXS4DZI1, Crucible toolsfv payload check and build, partition backup, OEM toggle, toolsfv write with full readback verification, Maintenance mode shortcut, unlock verification and toolsfv restore.",
+        "BootPatcher: patch an init_boot image for KernelSU Next LKM root, then patch AP and BL firmware archives (init_boot.img.lz4 root-patched, quest.fv.lz4 set to the verified Crucible-built 827,392 B toolsfv payload) so flashing an update keeps the unlock and root. Host-only; nothing is flashed from the screen.",
+        "Universal root options: live OEM detection with profiles for every major brand plus a generic fastboot fallback, and a Recommended route per phone (bootloader state, init_boot vs boot, framework).",
+        "Boot patching that works: Magisk assets are injected on the computer from the downloaded Magisk APK; AP firmware archives extract init_boot.img / boot.img locally.",
+        "Root manager handoff: install and open Magisk, KernelSU, KernelSU Next or APatch on the phone and push the boot image to its Download folder for in-app patching.",
+        "Clean handoffs: Orbit owns firmware discovery and download; Crucible owns EDL/MTK dumps and forensics - Forge opens them instead of duplicating their work."
+      ],
+      "deb": "/downloads/unbolt-forge-qt_3.4.124_all.deb",
+      "debSize": 7112782,
+      "debSha256": "142f5c7336d2cab6ca396449e2df1a3598f1bca21679621325ac6d0a9c655eae",
+      "exe": "/downloads/UnboltForge-setup.exe",
+      "exeSize": 151532296,
+      "exeSha256": "4ee45f99bd704051f8c047eb91b7a1c74c19055c830de004e67f2cb31cd2dbeb"
+    },
+    "orbit": {
+      "version": "3.3.190",
+      "notes": "Unbolt One update: Orbit 3.3.190 - rebuilt Linux, Windows and Android together, Forge and Crucible handoff, fusclient on PATH, Windows updater verifier bundled.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
+      "desktopVersion": "3.3.190",
+      "whatsNew": [
+        "Rebuilt Linux, Windows and Android together at 3.3.190 from one source, with matching hashes on the downloads page.",
+        "Firmware actions hand off to Unbolt Forge for rooting and Crucible for image/AVB analysis on desktop (hidden where no sibling apps exist).",
+        "The FUS CLI now ships on PATH as fusclient; fusclient --gui launches the desktop app.",
+        "Windows installer bundles the trusted update-manifest key and verifier, so signed auto-updates verify on Windows.",
+        "Man page, metainfo and site docs updated for multi-brand coverage, Device lab Odin flash/reboot and the CLI.",
+        "Android tutorial state now persists in the native bridge (SharedPreferences) so the first-run tour stays closed even if WebView storage is cleared.",
+        "Security hardening: cleartext traffic is off everywhere except Samsung's HTTP-only FOTA region lookup (fota-cloud-dn.ospserver.net) via a Network Security Config - the old app-wide usesCleartextTraffic flag is gone.",
+        "Linux desktop and signed Windows installer rebuilt on 3.3.188 with the same Manager-paired Orbit shell as Android.",
+        "Dock rebuilt to match Unbolt Manager: 66dp pill bar, 20dp radius, position-ramp hues (Home blue, Firmware violet, Archive cyan, Appearance green, More amber), 21dp icons, 10sp labels and a sliding pill aligned to the active cell.",
+        "Top bar paired with Manager: U mark, Orbit gradient wordmark, Phone status pill, and 44dp Search/Help chips; the duplicate suite status strip is gone on Orbit pages.",
+        "Buttons now use the shared 42dp pill style across pages, the tutorial and dialogs.",
+        "Linux desktop 3.3.187 rebuilt from the same source; Android APK 3.3.185 signed with the PolyQon release key.",
+        "Archive tab now lists what Orbit downloaded on Android too (Google/Xiaomi via Download Manager and Samsung fetches), with cached SHA-256 (large files hash in the background) and Refresh now actually reloads.",
+        "Android Verify folder and Open folder now answer honestly instead of pretending: verification stays desktop-only and the app names the real download folder.",
+        "Includes 3.3.181 multi-brand live firmware (Google Pixel + Xiaomi / Redmi / POCO lookups and downloads).",
+        "Firmware now covers Google Pixel and Xiaomi / Redmi / POCO as well as Samsung: brand tabs on the Firmware page with live lookups.",
+        "Google Pixel: official factory image and full OTA tables with SHA-256; Download streams the official dl.google.com zip (verified on desktop) and Flash opens Android Flash Tool.",
+        "Xiaomi / Redmi / POCO: recovery and fastboot package lookup (1,358 codenames / 3,180 builds), downloads via Android Download Manager or the desktop downloads folder with MD5 verification when published.",
+        "Bridge methods brandList, googleDownload, xiaomiDownload and openExternal added on both desktop and Android; copy updates describe the multi-brand workbench.",
+        "UI refresh: More opens a card menu (Phone, Device lab, Safety, Sources, Toolchain, Tutorial, About) instead of landing on About.",
+        "Home toolbox now has Device lab and Phone & slots tiles, with a Device lab quick action; crisp card hover lift, sticky-feel sub-tabs and phone-friendly spacing.",
+        "Copy updated to match reality: Orbit is read-only except Device lab's confirmed Odin flash/reboot actions.",
+        "Device lab: detect Download mode, dump/print PIT (heimdall), verify .tar.md5 trailers, reboot to download/normal, dry-run and flash Odin archives with odin4 (explicit confirmation).",
+        "Every released build: live build history for any model and CSC on desktop and Android, one tap to load a build into the target.",
+        "Android: List regions added (bounded FOTA probe); region list + build history now work natively in the APK.",
+        "Desktop 3.3.179: same engine improvements; channel selector labels now match verified FUS behaviour.",
+        "Icon finished: 4096 px master render, bloom outside the ring only, the Unbolt bolt on the ring gradient, floating stars, a bigger rocket and a thinner ring.",
+        "Tutorial overlay springs in with sliding steps (Escape closes it, Next takes focus); download progress animates on the compositor for a steadier frame rate.",
+        "Now simply Orbit everywhere. Windows packaging fixed: the shared kit and language files ship inside the installer and a missing one degrades instead of stopping launch. Verify folder reports the real result, and the Firmware target diff renders on every phone state.",
+        "New transparent neon Orbit icon in the Unbolt Forge style, with the Unbolt bolt in the glowing centre.",
+        "Bouncier direction-aware spring page transitions, refined cards, dock/tab pills and buttons; compositor-only motion tuned for high refresh displays.",
+        "UI polish: one merged no-phone Home card, live Appearance preview with per-theme swatches, searchable actions in the palette, tidier empty Device page.",
+        "Check target shows Samsung's version, file name, size, CRC32 and the anti-rollback (update bit) verdict.",
+        "Archive and Verify share Downloads/orbit, with Copy SHA and Open folder actions."
+      ],
+      "apk": "/downloads/Orbit-3.3.190-release.apk",
+      "apkVersion": "3.3.190",
+      "apkSize": 2849101,
+      "apkSha256": "d361f474a5e9bbfb4349a4617c5339070d95c82d4e153faa565e83a2c7ce1fd6",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+      "deb": "/downloads/orbit-qt_3.3.190_all.deb",
+      "debSize": 5113432,
+      "debSha256": "f0698ff440db233aec4e9e8c214a564a1028714a42d83d946ff9e754997dd2de",
+      "exe": "/downloads/Orbit-setup.exe",
+      "exeSize": 148283104,
+      "exeSha256": "8f1c0f43a9a8124b206f8ff015e654b4dd748c09f22423e1f5612ac44db2a4bf"
+    },
+    "polyqon-xposed": {
+      "version": "0.9.80",
+      "notes": "Unbolt One update: the whole suite shipped together. PolyQon Xposed 0.9.80 - the module's own app process carries the libxposed service classes, so the app-to-module remote store binds.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol5.tar.gz",
+      "whatsNew": [
+        "Remote settings between the PolyQon app and the module work: the service binds in the module's app process."
+      ],
+      "apk": "/downloads/polyqon-xposed-0.9.80.apk",
+      "apkVersion": "0.9.80",
+      "apkSize": 1385969,
+      "apkSha256": "7ad3cb4e1bf462ca605b05a78f4139588a080bfb9d3aed0ac330afec0c49661f",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+    },
+    "polyqon": {
+      "version": "0.9.499",
+      "notes": "Unbolt One update: the whole suite shipped together. PolyQon 0.9.499 on the phone and 4.1.64 on the desktop: smaller package, complete native bridge, Qonnect only for a real handset.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
+      "desktopVersion": "4.1.65",
+      "whatsNew": [
+        "Desktop engine channel: theme, overlay, recovery, boot animation, notification, settings, display and state actions now reach the connected phone.",
+        "Boot animation gallery, install, verify and restore use the complete native bridge; the catalog matches the APK (52 packs).",
+        "Package is about 2.4x smaller: unused 3D models, scrcpy video stream and vendor JS libraries removed.",
+        "User data moved to ~/.local/share/polyqon; --version added; Qonnect lights only for a real handset."
+      ],
+      "apk": "/downloads/polyqon-app-0.9.499-webview.apk",
+      "apkVersion": "0.9.499",
+      "apkSize": 3822359,
+      "apkSha256": "3251697bd6eb31f3fc23f0219d47356bb02a2efbd8939ab8fc4f2ca7b01bdea9",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
+      "deb": "/downloads/polyqon-qt_4.1.65_amd64.deb",
+      "debSize": 4705090,
+      "debSha256": "fbad468f798de0676dddbb713aaa242e30efb568adcba2c2da6690426f810650",
+      "debArm64": "/downloads/polyqon-qt_4.1.64_arm64.deb",
+      "debArm64Size": 4657200,
+      "debArm64Sha256": "71d3cfdc6ca74349d985441dcf0ebf6d17564e09a9a2d0f67fb04826288a24f9",
+      "exe": "/downloads/PolyQon-setup.exe",
+      "exeSize": 146522792,
+      "exeSha256": "72d59cff1af67d9651b9eb2083bd4cc660161321e9a99e189e67d5612d868980"
+    },
+    "unbolt-home": {
+      "version": "0.21.69",
+      "notes": "Unbolt One update: Unbolt Home 0.21.69 - redrawn detailed high-res launcher icon, brighter with a baked neon glow (default, dark, green, violet and monochrome variants).",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
+      "whatsNew": [
+        "Launcher icon scaled into the adaptive-icon safe zone so the roof, sparkles and glow are no longer clipped around the edges; the house-and-bolt keeps its colour on every launcher shape.",
+        "New Home launcher icon: the house-and-bolt mark is redrawn detailed and high-resolution at every density (108-432px), with brighter gradient strokes and a baked neon glow in the default, dark, green and violet variants, plus a matching monochrome vector for themed icons.",
+        "Release builds no longer emit debug log lines: those calls are compiled debug-only.",
+        "Internal cleanup; identical behaviour and layout to 0.21.59."
+      ],
+      "apk": "/downloads/UnboltHome-0.21.69-release.apk",
+      "apkVersion": "0.21.69",
+      "apkSize": 15722145,
+      "apkSha256": "e997d38e7cfbe7431176f585a1a083d1e72a14b4fc814dfc93ef79522bdf8ab4",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+    },
+    "unbolt-manager": {
+      "version": "1.1.112",
+      "notes": "Unbolt One update: Unbolt Manager 1.1.112 - new Soft reboot option in the Restart sheet (restarts Android zygote without a full reboot, root stays active).",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
+      "whatsNew": [
+        "New Soft reboot option in the Restart sheet: restarts Android's framework (zygote) via KernelSU's ksud soft-reboot without a full phone reboot; root stays active. One-shell probe for the restart targets makes the sheet snappier.",
+        "Restart sheet wording: Download mode detail now reads 'Odin flashing mode' and its confirmation says 'Odin download mode' (SamFw removed); keeps the top-bar restart button from 1.1.110.",
+        "Top-bar restart button: the custom power chip now sits in the header where the '?' Help chip was and opens the same restart sheet (reboot system, recovery, SystemUI, download mode, power off, EDL where supported). Help stays on the dock and in More.",
+        "Xposed modules tab fixed: modules and scopes come from Vector's own CLI over the Binder bridge (no SQLite WAL lock errors), root probes run in parallel and first load shows a proper loading state instead of a false \"framework not installed\".",
+        "Xposed module toggles and scope add/remove now go through Vector CLI so the running daemon stays consistent; the fake lspd self row is hidden and the Xposed pill reflects real framework activity.",
+        "Module store translated to English: all 30 LSPosed repository entries have English summaries and author names; unknown non-English entries fall back to an English notice."
+      ],
+      "apk": "/downloads/UnboltManager-1.1.112-release.apk",
+      "apkVersion": "1.1.112",
+      "apkSize": 6892781,
+      "apkSha256": "96639e01fcb67616c257c4cbc6fdd44b7888ea70b234e405b609e7889251d9dc",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+    },
+    "unbolt-dev": {
+      "version": "1.2.40",
+      "notes": "Unbolt One update: the whole suite shipped together. Unbolt Dev 1.2.40 - shared 1400 ms family splash on the rebuilt dock, Packs tab and widget diagnostics.",
+      "whatsNew": [
+        "Shared 1400 ms family splash (accent ring and bolt, UNBOLT wordmark, product name, 'Unbolt One Suite' progress) replaces the old boot overlay.",
+        "Dock rebuilt: Icons, Widgets, Packs, More - with a page switcher for your widget and the suite's app widgets.",
+        "Packs tab: every signed .ubpack, Send to Unpaq, and your recent widget saves.",
+        "Device diagnostics is a widget template you can add and restyle; full telemetry one tap.",
+        "Appearance and a replayable tutorial live under More."
+      ],
+      "apk": "/downloads/UnboltDev-1.2.40-release.apk",
+      "apkVersion": "1.2.40",
+      "apkSize": 3023796,
+      "apkSha256": "3ee5aa5d6ae6b5f6d704b62037c0c5a5e181139aba1458390e6bd24cd097d75f",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+    },
+    "unpaq": {
+      "version": "0.1.40",
+      "notes": "Unbolt One update: Unpaq 0.1.40 - the icon box is bigger (fills the adaptive frame), brighter, with the same baked neon glow as the new Home icon.",
+      "whatsNew": [
+        "Bigger icon box: the repack box now fills the adaptive-icon frame (was small and centred), redrawn brighter with a baked neon glow and matching monochrome for themed icons; default, lava, mint and violet variants.",
+        "Shared 1400 ms family splash (accent ring and bolt, UNBOLT wordmark, product name, 'Unbolt One Suite' progress).",
+        "Dock: PolyQon, Manager, Home, Store, More - the Hub shelf is gone, it had no packs of its own.",
+        "More: haptic feedback (on/off, four levels, test), the tutorial, and a version card.",
+        "Appearance sheet rebuilt: theme chips, palette swatch cards, density and a live preview."
+      ],
+      "apk": "/downloads/com.unbolt.unpaq-0.1.40.apk",
+      "apkVersion": "0.1.40",
+      "apkSize": 1697289,
+      "apkSha256": "f7e31f0aad6114d1fc7a895df2e467bb33e08639757a39603a8cceae9cf5761a",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+    },
+    "stemcell": {
+      "version": "0.10.4",
+      "notes": "Unbolt One update: the whole suite shipped together. Stemcell 0.10.4 - first family splash.",
+      "apk": "/downloads/stemcell-app-0.10.4-release.apk",
+      "apkVersion": "0.10.4",
+      "apkSize": 1835226,
+      "apkSha256": "2f8ba032e7a0cda0d7a226c0202df4d11900af08ef0de9784eda98121cf0291a",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+    }
+  },
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q734VZbSp5LB0UzkaaLymqbW9wDUP8vV7kLp6F/M9MNudwBEh/PDD7aUsVplp47Q9kPSaCU6FBVEIY7wakbtGwE=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nJOldx9Ig2yp2mzXfgCx55K1rM0sV0/kyRk4aJe8N08DeI0ceVmM6+6x72mQ2SVYSCKG4k6SIbg8FJA17uyUGAA==",
+  "manifestSigKeyId": "unbolt-update-2026-12-primary",
+  "manifestSignatureAlg": "minisign"
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Appearance</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="appearance.css">
+</head>
+<body>
+<section class="group" data-accent="look" id="appIconGroup">
+  <span class="card-eyebrow">APPEARANCE</span>
+  <h2>App icon</h2>
+  <p class="subtitle">The launcher icon for this app. It applies immediately and the choice survives restarts.</p>
+  <div class="icon-picks" id="appIconPicks"></div>
+</section>
+<section id="tab-look">
+      <div class="setting">
+        <span class="lbl" id="lblShellTheme">Theme</span>
+        <div class="preset-tiles" id="presetTiles" role="group" aria-labelledby="lblShellTheme"></div>
+      </div>
+      <p class="hint">Nine full themes for the app itself. A picked accent stays on top.</p>
+      <div class="setting" id="presetRadiusRow">
+        <span class="lbl" id="lblPresetRadius">Corner radius</span>
+        <input id="presetRadius" type="range" min="4" max="40" step="1"
+               aria-labelledby="lblPresetRadius" style="flex:1 1 140px" />
+        <output id="presetRadiusVal" style="min-width:52px;text-align:right"></output>
+      </div>
+      <p class="hint">Saved per theme — each theme remembers its own shape.</p>
+      <div class="setting"><span class="lbl" id="lblAccent">Accent</span>
+        <div class="accents" id="accents" role="group" aria-labelledby="lblAccent"></div>
+      </div>
+      <p class="hint">Changes the app's buttons and highlights, not the phone's colours.</p>
+      <div class="setting"><span class="lbl" id="lblMotion">Motion profile</span>
+        <select id="motionProfile" class="hexbox slim" aria-labelledby="lblMotion">
+          <option value="auto" selected>Auto (recommended)</option>
+          <option value="full">Full</option>
+          <option value="balanced">Balanced</option>
+          <option value="reduced">Reduced</option>
+        </select></div>
+      <div class="log" id="lookLog"></div>
+      <div class="card-actions">
+        <button type="button" class="ca-apply" data-pq-apply="appearance">Apply</button>
+        <button type="button" class="ca-reset" data-pq-reset="appearance">Reset</button>
+      </div>
+
+
+
+    
+  </section>
+<script src="theme-presets.js"></script>
+<script src="appearance.js"></script>
+</body>
+</html>

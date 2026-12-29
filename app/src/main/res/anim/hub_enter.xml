@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later · Copyright 2026, Unbolt Inc.
+     Enter: one motion for every screen - fade with an 8dp rise, 200ms
+     decelerate. The tab switch in MainActivity uses the same numbers. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:interpolator/decelerate_quint">
+    <alpha
+        android:duration="200"
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0" />
+    <translate
+        android:duration="200"
+        android:fromYDelta="1%"
+        android:toYDelta="0%" />
+</set>

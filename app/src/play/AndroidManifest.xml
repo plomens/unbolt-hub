@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+
+  Google Play variant. The full build keeps the suite self-updater;
+  Play forbids apps from installing packages outside its own update flow,
+  so the install permission is removed here and the update surfaces are
+  gated in code by BuildConfig.PLAY_BUILD.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove" />
+
+    <!-- The Play build has no Xposed module or rooting tool card (gated in
+         ToolRegistry), so it has no reason to look for their packages. -->
+    <queries>
+        <package android:name="com.polyqon.xposed" tools:node="remove" />
+        <package android:name="com.unbolt.dev" tools:node="remove" />
+        <package android:name="com.unbolt.unpaq" tools:node="remove" />
+        <package android:name="org.lsposed.manager" tools:node="remove" />
+        <package android:name="org.matrix.vector.manager" tools:node="remove" />
+        <package android:name="com.unbolt.rootforge" tools:node="remove" />
+    </queries>
+
+</manifest>

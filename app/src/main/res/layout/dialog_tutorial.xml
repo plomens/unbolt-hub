@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<!--
+  The shared tour layout, matched to PolyQon's (the suite reference): counter,
+  title, body, dots, then Close / Back / Next in that order. The dialog itself
+  carries no button bar, so the order and the weighting are ours.
+-->
+<!-- On a 320dp-tall screen the tour is taller than the window, which pushed
+     its buttons off-screen. Scrolling keeps every control reachable. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/tutorial_step_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableStart="@null"
+        android:textAppearance="@style/TextAppearance.UnboltHub.Section"
+        android:textColor="?attr/colorPrimary" />
+
+    <TextView
+        android:id="@+id/tutorial_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textAppearance="?attr/textAppearanceHeadlineSmall"
+        android:textColor="?attr/colorOnSurface"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tutorial_body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:lineSpacingExtra="2dp"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        android:textColor="?attr/colorOnSurfaceVariant" />
+
+    <LinearLayout
+        android:id="@+id/tutorial_dots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/tutorial_dot_1"
+            android:layout_width="@dimen/tutorial_dot"
+            android:layout_height="@dimen/tutorial_dot"
+            android:background="@drawable/bg_dot" />
+
+        <View
+            android:id="@+id/tutorial_dot_2"
+            android:layout_width="@dimen/tutorial_dot"
+            android:layout_height="@dimen/tutorial_dot"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_dot" />
+
+        <View
+            android:id="@+id/tutorial_dot_3"
+            android:layout_width="@dimen/tutorial_dot"
+            android:layout_height="@dimen/tutorial_dot"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_dot" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tutorial_close"
+            style="@style/Widget.UnboltHub.Button.Ghost"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:maxLines="1"
+            android:text="@string/tutorial_close"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tutorial_back"
+            style="@style/Widget.UnboltHub.Button.Ghost"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:maxLines="1"
+            android:text="@string/tutorial_back"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tutorial_next"
+            style="@style/Widget.UnboltHub.Button"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1.4"
+            android:maxLines="1"
+            android:text="@string/tutorial_next"
+            android:textColor="?attr/colorOnPrimary"
+            android:textStyle="bold"
+            app:backgroundTint="?attr/colorPrimary" />
+    </LinearLayout>
+</LinearLayout>
+</ScrollView>

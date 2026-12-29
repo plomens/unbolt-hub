@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- read PolyQon ThemeProvider (com.polyqon.app.theme/theme); signature-level, shared family cert -->
+    <uses-permission android:name="com.polyqon.app.permission.THEME" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.compass" android:required="false" />
+    <uses-feature android:name="android.hardware.vibrator" android:required="false" />
+
+    <queries>
+        <package android:name="com.polyqon.app" />
+        <package android:name="com.polyqon.xposed" />
+        <package android:name="com.unbolt.home" />
+        <package android:name="com.unbolt.manager" />
+        <package android:name="com.unbolt.dev" />
+        <package android:name="com.unbolt.unpaq" />
+        <package android:name="org.lsposed.manager" />
+        <package android:name="org.matrix.vector.manager" />
+        <package android:name="com.unbolt.rootforge" />
+        <package android:name="com.unbolt.orbit" />
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <!-- Package visibility (Android 11+): the shelf asks which hosts can actually receive a
+             pack. Without this, queryIntentActivities() returns nothing and every button would be
+             hidden even when the receiver exists. -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="content" android:mimeType="application/zip" />
+        </intent>
+    </queries>
+
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <application
+        android:name=".HubApp"
+        android:allowBackup="false"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="false"
+        android:theme="@style/Theme.UnboltHub">
+
+        <!-- Not exported: every entry point is an activity-alias below (the chosen
+             icon), and an exported activity with no intent filter lets any app start
+             it directly. Found by the APK audit, 2026-12-08. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.UnboltHub.Splash" />
+
+        <!-- Launcher entries: one alias per icon in Appearance. Exactly one is enabled
+             at a time, and MainActivity itself is no longer a launcher entry, so the
+             chosen icon is the only one the launcher can show (same model as PolyQon). -->
+        <activity-alias
+            android:name=".IconOriginal"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher_round"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconMint"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_mint"
+            android:roundIcon="@mipmap/ic_launcher_mint"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconLava"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_lava"
+            android:roundIcon="@mipmap/ic_launcher_lava"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".IconMono"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_mono"
+            android:roundIcon="@mipmap/ic_launcher_mono"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false"
+            android:label="@string/search_title"
+            android:theme="@style/Theme.UnboltHub" />
+
+        <activity
+            android:name=".play.PlaygroundActivity"
+            android:exported="false"
+            android:label="@string/playground_screen_title"
+            android:theme="@style/Theme.UnboltHub" />
+
+        <activity
+            android:name=".play.ToyActivity"
+            android:exported="false"
+            android:label="@string/playground_screen_title"
+            android:theme="@style/Theme.UnboltHub" />
+    
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.suiteupdates"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/suite_updates_paths" />
+        </provider>
+
+        <!-- Design packs handed over by the shelf or a file manager. Content URIs arrive as
+             application/zip; the importer validates the manifest before installing. -->
+        <activity
+            android:name=".PackImportActivity"
+            android:exported="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:mimeType="application/zip" />
+                <data android:scheme="content" android:mimeType="application/octet-stream" />
+                <data android:scheme="file" android:mimeType="application/zip" />
+                <data android:scheme="file" android:mimeType="application/octet-stream" />
+            </intent-filter>
+            <!-- A .ubpack shared from Unpaq, Dev, a file manager or another phone. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+        </activity>
+        <receiver android:name=".SuiteEventReceiver"
+            android:exported="true"
+            android:permission="com.polyqon.app.permission.THEME">
+        <intent-filter>
+            <action android:name="com.polyqon.app.action.THEME_CHANGED" />
+            <action android:name="com.polyqon.app.action.PACK_APPLIED" />
+            <action android:name="com.polyqon.app.action.PACK_REMOVED" />
+            <action android:name="com.polyqon.app.action.THEME_RESET" />
+            <action android:name="com.unbolt.unpaq.action.PACK_INSTALLED" />
+        </intent-filter>
+    </receiver>
+
+</application>
+</manifest>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<resources>
+    <!-- Unbolt family light palette. Night overrides live in values-night. -->
+    <color name="uf_bg">#F2F2F7</color>
+    <color name="uf_input">#FFFFFF</color>
+    <color name="uf_panel">#FFFFFF</color>
+    <color name="uf_panel_high">#E4E9F2</color>
+    <color name="uf_border">#D9DCE3</color>
+    <color name="uf_chip_fill">#0D000000</color>
+    <color name="uf_chip_ink">#1B2438</color>
+    <color name="uf_text">#1C1C1E</color>
+    <color name="uf_dim">#6E6E73</color>
+    <color name="uf_accent">#4F6BDB</color>
+    <color name="uf_green">#1B8A44</color>
+    <color name="uf_cyan">#006B7A</color>
+    <color name="uf_gold">#8A5100</color>
+    <color name="uf_lava">#C44A2A</color>
+    <color name="uf_purple">#6A1FB0</color>
+
+    <color name="md_primary">#4F6BDB</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#E0E6FF</color>
+    <color name="md_on_primary_container">#1A2A66</color>
+    <color name="md_secondary">#1B8A44</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#DDF5E5</color>
+    <color name="md_on_secondary_container">#0B3A1D</color>
+    <color name="md_tertiary">#7C5BD6</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#EDE4FF</color>
+    <color name="md_on_tertiary_container">#2D1B57</color>
+    <color name="md_background">#F4F6FB</color>
+    <!-- The strip behind the clock and the app bar itself. Dark by brand in
+         night; the page colour in light so the top bar cannot stay black. -->
+    <color name="suite_bar">#F4F6FB</color>
+    <!-- The family startup is the same dark stage in every theme, so the system
+         splash and the BoltSplashView lockup read as one animation.
+         Family veil #010208 matches Unbolt Home's BoltSplashView.BG and
+         unbolt_launch_veil. -->
+    <color name="splash_background">#010208</color>
+    <color name="md_on_background">#1C1C1E</color>
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_on_surface">#1C1C1E</color>
+    <color name="md_surface_variant">#F3F5FA</color>
+    <color name="md_on_surface_variant">#6E6E73</color>
+    <color name="md_outline">#C9C9CE</color>
+    <color name="md_outline_variant">#E4E9F2</color>
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_low">#F8F9FC</color>
+    <color name="md_surface_container">#FFFFFF</color>
+    <color name="md_surface_container_high">#F3F5FA</color>
+    <color name="md_surface_container_highest">#E4E9F2</color>
+    <color name="md_error">#B3261E</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_inverse_surface">#1C1C1E</color>
+    <color name="md_inverse_on_surface">#F2F2F7</color>
+
+    <color name="hero_text">#111827</color>
+    <!-- PolyQon accent: the welcome kicker and the headline bar -->
+    <color name="hero_accent">#FF6F8CFF</color>
+    <color name="hero_text_dim">#5F6B85</color>
+
+    <color name="icon_bg_mint">#34D399</color>
+    <color name="icon_bg_lava">#F97316</color>
+    <color name="icon_bg_mono">#C9CED9</color>
+</resources>

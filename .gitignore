@@ -1,0 +1,23 @@
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+keystore.properties
+desktop/dist/
+
+# build artefacts (tidy pass 2026-11-22)
+*.apk
+*.idsig
+*.deb
+.DS_Store
+*.orig
+*.rej
+*.bak
+*.tmp
+dist/
+__pycache__/
+*.py[cod]
+.kotlin/
+*.aab
+*.log

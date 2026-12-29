@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Appearance destination. Anchor: the "App icon" section.
+#
+# The dock is present in the hierarchy before the WebView home screen has
+# settled, and a tap dispatched in that window does not change tabs (measured
+# on R58TEST000001, 2026-12-11: tap COMPLETED, still on Home). So: wait for the
+# home screen, then tap, then tap once more only if the destination did not open.
+appId: com.unbolt.hub
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Toolbox"
+    timeout: 20000
+- tapOn:
+    text: "Appearance"
+    retryTapIfNoChange: true
+- runFlow:
+    when:
+      notVisible: "App icon"
+    commands:
+      - tapOn: "Appearance"
+- assertVisible: "App icon"

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@mipmap/hub_icon_bg_lava" />
+    <foreground android:drawable="@mipmap/hub_icon_fg_lava" />
+    <monochrome android:drawable="@mipmap/hub_icon_mono" />
+</adaptive-icon>

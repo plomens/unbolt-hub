@@ -1,0 +1,1 @@
+Offline device dashboard, toolbox and sensor playground

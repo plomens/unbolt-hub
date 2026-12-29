@@ -1,0 +1,41 @@
+Unbolt Hub
+Copyright 2026, Unbolt Inc.
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. The full text is in LICENSE; a copy is packaged with every APK as
+assets/LICENSE.
+
+Third-party components
+----------------------
+| Component                          | What we use                                                              | Licence          | Copyright holder              |
+| AndroidX appcompat 1.7.0           | AppCompat activities and theming                                          | Apache-2.0       | The Android Open Source Project |
+| AndroidX constraintlayout 2.2.2    | Screen layouts                                                            | Apache-2.0       | The Android Open Source Project |
+| AndroidX core 1.19.1               | Platform helpers                                                          | Apache-2.0       | The Android Open Source Project |
+| AndroidX core-splashscreen 1.0.1   | Launch splash                                                             | Apache-2.0       | The Android Open Source Project |
+| AndroidX dynamicanimation 1.0.0    | Spring and fling animation                                                | Apache-2.0       | The Android Open Source Project |
+| AndroidX fragment 1.8.9            | Fragment host                                                             | Apache-2.0       | The Android Open Source Project |
+| AndroidX recyclerview 1.4.0        | Lists                                                                     | Apache-2.0       | The Android Open Source Project |
+| AndroidX security-crypto 1.1.0     | Encrypted preferences (SecurePrefs)                                       | Apache-2.0       | The Android Open Source Project |
+| Material Components 1.14.0         | Material widgets and dialogs                                              | Apache-2.0       | The Android Open Source Project |
+| Python standard library            | Desktop front-end (tkinter window and helpers)                            | PSF License      | Python Software Foundation    |
+| python-qrcode (desktop/vendor/qrcode) | Pairing QR codes in the desktop app, vendored                          | BSD-3-Clause     | 2011, Lincoln Loop            |
+| JUnit 4.13.2                       | Unit tests only, not redistributed in the APK                             | EPL-1.0          | Eclipse Foundation            |
+| org.json 20240303                  | Unit tests only, not redistributed in the APK                             | Public Domain    | JSON.org contributors         |
+
+The desktop front-end under desktop/ is written against the Python standard
+library, except for the vendored python-qrcode package whose BSD-3-Clause text
+sits beside it in desktop/vendor/qrcode/LICENSE.
+
+Unbolt Hub's own code is GPL-3.0-or-later. The copyright and licence terms
+above apply to those components only.
+
+Trademarks
+----------
+"Unbolt", "Unbolt One", "Unbolt Home", "Unbolt Hub", "Unbolt Manager",
+"PolyQon", "RootForge" and "Orbit" are trademarks of Unbolt Inc. The GPL grants
+rights to the code only; it grants no trademark rights. Forks and derivative
+works must use their own name, logo and branding, and must not present
+themselves as official Unbolt releases. See BRAND-POLICY.md.

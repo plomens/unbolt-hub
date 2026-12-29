@@ -1,0 +1,438 @@
+{
+ "builds": {
+  "F711BXXSJJZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-F711B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "\u2014"
+  },
+  "F721BXXSCIZK4": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "patched",
+   "model": "SM-F721B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED-ONLY-STRING"
+  },
+  "F731BXXS7GZH2": {
+   "abl": "\u2014",
+   "kind": "ruled",
+   "model": "SM-F731B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "F741BXXS4DZI1": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-F741B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "F741BXXS4EZJ1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-F741B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "F741U1UES4EZJ1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "patched",
+   "model": "SM-F741U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "F741USQS4EZJ1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "patched",
+   "model": "SM-F741U",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "F926BXXSJJZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-F926B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "\u2014"
+  },
+  "F936BXXSCIZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-F936B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "F946BXXS7GZG1": {
+   "abl": "\u2014",
+   "kind": "ruled",
+   "model": "SM-F946B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "F9560ZSS4EZK1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-F9560",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "F956BXXS4DZI1": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-F956B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "F956BXXS4EZL1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-F956B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "F956NKSS4EZK1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-F956N",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "F956U1UES3CZC5": {
+   "abl": "\u2014",
+   "kind": "unscanned",
+   "model": "SM-F956U1",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "\u2014"
+  },
+  "F956U1UEU4EZIH": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "patched",
+   "model": "SM-F956U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "F956USQS4DZH5": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-F956U",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "F956USQS4EZJ1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-F956U",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "G996U1UESJHZB1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-G996U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "\u2014"
+  },
+  "G998U1UESJHZB1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-G998U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "\u2014"
+  },
+  "S901U1UESAGZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-S901U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "S906U1UESAGZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-S906U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "S908U1UESAGZK7": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "patched",
+   "model": "SM-S908U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED-ONLY-STRING"
+  },
+  "S911BXXSAFZI1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-S911B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "S916BXXS8DYG2": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-S916B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "S916BXXSAFZI1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-S916B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "S918BXXS8DYF1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "ruled",
+   "model": "SM-S918B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "S918BXXSAFZI1": {
+   "abl": "\u2014",
+   "kind": "ruled",
+   "model": "SM-S918B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "NO-LOAD-PATH"
+  },
+  "S921U1UES4BYG2": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S921U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S921U1UES6DZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S921U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S921U1UES6EZJ1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "patched",
+   "model": "SM-S921U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "S921USQS6DZI1": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-S921U",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S921USQS6EZJ1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-S921U",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "S926U1UES4CZA1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S926U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S926U1UES6DZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S926U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S926USQS6DZI1": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-S926U",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S928BXXS6DZI1": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-S928B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S928BXXS6EZJ1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-S928B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "S928BXXU5DZDP": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-S928B",
+   "quest": 590336,
+   "source": "community confirmed (oems24-audit issue #10)",
+   "uefi": "UNPATCHED"
+  },
+  "S928U1UES4BYF5": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S928U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S928U1UES6DZH3": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S928U1",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S928USQS6DZI1": {
+   "abl": "\u2014",
+   "kind": "unpatched",
+   "model": "SM-S928U",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S928USQS6EZK1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-S928U",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "S931BXXS8BZB5": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S931B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S931BXXSCCZH1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S931B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S931BXXSDDZJ1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-S931B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "S931USQSDDZJ1": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "patched",
+   "model": "SM-S931U",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "S936BXXS5AYF6": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S936B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S936BXXSDDZJ1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-S936B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  },
+  "S937BXXS2AYG8": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S937B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S938BXXS4AYF2": {
+   "abl": "NO-LOAD-PATH",
+   "kind": "unpatched",
+   "model": "SM-S938B",
+   "quest": 590336,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "UNPATCHED"
+  },
+  "S938BXXSDDZJ1": {
+   "abl": "\u2014",
+   "kind": "patched",
+   "model": "SM-S938B",
+   "quest": 0,
+   "source": "offline BL scan 2026-12-28",
+   "uefi": "PATCHED"
+  }
+ },
+ "confirmed": {
+  "SM-F956B": {
+   "build": "F956BXXS4DZI1",
+   "note": "Verified on our hardware 2026-12-28"
+  },
+  "SM-S928B": {
+   "build": "S928BXXU5DZDP",
+   "note": "Confirmed by @rabaimor / keyarr (oems24-audit issue #10) using S928BXXS4BYH2 ABL in toolsfv"
+  }
+ },
+ "target": {
+  "build": "F956BXXS4DZI1",
+  "loader": "F956BXXS4DZI1",
+  "model": "SM-F956B",
+  "spl": "2026-09-05",
+  "unlockedLoader": "F956BXXS2BYGB"
+ },
+ "updated": "2026-12-28"
+}

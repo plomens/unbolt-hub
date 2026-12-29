@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Home destination. Anchor: the WebView's content description — the home screen
+# is the embedded site, and web text is not in the native hierarchy.
+appId: com.unbolt.hub
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Toolbox"
+    timeout: 20000

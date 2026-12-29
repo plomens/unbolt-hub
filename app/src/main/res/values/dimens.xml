@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_padding">18dp</dimen>
+    <dimen name="card_radius">24dp</dimen>
+    <dimen name="row_gap">12dp</dimen>
+    <dimen name="badge_size">40dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="sheet_radius">24dp</dimen>
+    <dimen name="tutorial_dot">6dp</dimen>
+    <!-- Toy cards keep their 218dp look, but grow instead of clipping when
+         the text needs more room (narrow screens wrap the copy further). -->
+    <dimen name="toy_card_min_height">218dp</dimen>
+    <dimen name="purpose_gap">12dp</dimen>
+</resources>

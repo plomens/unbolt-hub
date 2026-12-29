@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Playground destination. Anchor: the subtitle above the toy grid.
+appId: com.unbolt.hub
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Toolbox"
+    timeout: 20000
+- tapOn:
+    text: "Playground"
+    retryTapIfNoChange: true
+- runFlow:
+    when:
+      notVisible: "Offline toys for this phone's sensors."
+    commands:
+      - tapOn: "Playground"
+- assertVisible: "Offline toys for this phone's sensors."

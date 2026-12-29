@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<!-- Light / dark chip — same 44 dp squircle as the "?" chip, same 6 dp wrapper gaps, so the chips sit 12 dp apart. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingStart="6dp"
+    android:paddingEnd="6dp">
+
+    <!-- PolyQon's chip exactly, as a view: 44 dp square, 12 dp corners, chip fill
+         at 55 %, transparent 1 dp hairline, the live mode emoji (moon / sun / loop)
+         at 16 sp and the site's 0.92 press scale. -->
+    <com.unbolt.hub.ui.ThemeIconButton
+        android:id="@+id/action_theme_button"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:contentDescription="@string/action_theme" />
+</FrameLayout>

@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright 2026, Unbolt Inc.
+# Toolbox destination. The separate Updates screen was retired:
+# each tool card now carries its own UPDATE <version> button, so this flow asserts
+# the list itself, then that at least one family app is listed.
+appId: com.unbolt.hub
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible: "Toolbox"
+    timeout: 20000
+- tapOn:
+    text: "Toolbox"
+    retryTapIfNoChange: true
+- assertVisible: "Unbolt Manager"
+- assertVisible: "PolyQon"

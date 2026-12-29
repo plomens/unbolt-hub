@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<resources>
+    <!-- Keyed tag marking a card whose accent was set explicitly (per-item),
+         so the tree-wide glow pass in Ui.glowCards skips it and never re-tints
+         it back to the theme accent. -->
+    <item name="hub_card_pinned" type="id" />
+</resources>

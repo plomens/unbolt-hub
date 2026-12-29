@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<resources>
+    <!-- Tablets: keep the reading column near 640dp instead of stretching rows. -->
+    <dimen name="screen_padding">72dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="row_gap">14dp</dimen>
+    <dimen name="purpose_gap">14dp</dimen>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later · Copyright 2026, Unbolt Inc.
+     Hold: the outgoing screen stays put while the next one rises over it. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <alpha
+        android:duration="240"
+        android:fromAlpha="1.0"
+        android:toAlpha="1.0" />
+</set>

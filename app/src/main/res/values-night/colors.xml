@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<resources>
+    <!-- Unbolt brand system, November 2026 — see
+         UnboltLauncher/docs/BRAND-SYSTEM-2026-11.md. These token names are the
+         Hub's existing v1 names, remapped to the canonical brand palette. -->
+    <color name="uf_bg">#0A0C14</color>
+    <color name="uf_input">#1A2438</color>
+    <color name="uf_panel">#131A2C</color>
+    <color name="uf_panel_high">#24304C</color>
+    <color name="uf_border">#36415C</color>
+    <color name="uf_chip_fill">#0FFFFFFF</color>
+    <color name="uf_chip_ink">#E9EEFF</color>
+    <color name="uf_text">#F2F5FF</color>
+    <color name="uf_dim">#9AA6C3</color>
+    <color name="uf_accent">#6F8CFF</color>
+    <color name="uf_green">#4ADE80</color>
+    <color name="uf_cyan">#5EE7FF</color>
+    <color name="uf_gold">#FFC24D</color>
+    <color name="uf_lava">#FF7A59</color>
+    <color name="uf_purple">#C49BFF</color>
+
+    <!-- Material 3 roles, mapped to the brand palette and chip pairs. -->
+    <color name="md_primary">#6F8CFF</color>
+    <color name="md_on_primary">#081018</color>
+    <color name="md_primary_container">#1A2850</color>
+    <color name="md_on_primary_container">#F4F7FF</color>
+    <color name="md_secondary">#4ADE80</color>
+    <color name="md_on_secondary">#081018</color>
+    <color name="md_secondary_container">#123222</color>
+    <color name="md_on_secondary_container">#F4F7FF</color>
+    <color name="md_tertiary">#B083FF</color>
+    <color name="md_on_tertiary">#081018</color>
+    <color name="md_tertiary_container">#1A2438</color>
+    <color name="md_on_tertiary_container">#F4F7FF</color>
+    <color name="md_background">#0A0C14</color>
+    <!-- The strip behind the clock and the app bar itself (night: the suite black). -->
+    <color name="suite_bar">#05070D</color>
+    <!-- The family startup is the same dark stage in every theme, so the system
+         splash and the BoltSplashView lockup read as one animation.
+         Family veil #010208 matches Unbolt Home's BoltSplashView.BG and
+         unbolt_launch_veil. -->
+    <color name="splash_background">#010208</color>
+    <color name="md_on_background">#F2F5FF</color>
+    <color name="md_surface">#131A2C</color>
+    <color name="md_on_surface">#F2F5FF</color>
+    <color name="md_surface_variant">#1A2438</color>
+    <color name="md_on_surface_variant">#9AA6C3</color>
+    <color name="md_outline">#36415C</color>
+    <color name="md_outline_variant">#24304C</color>
+    <color name="md_surface_container_lowest">#05070D</color>
+    <color name="md_surface_container_low">#0D1326</color>
+    <color name="md_surface_container">#131A2C</color>
+    <color name="md_surface_container_high">#1A2438</color>
+    <color name="md_surface_container_highest">#24304C</color>
+    <color name="md_error">#FF7A59</color>
+    <color name="md_on_error">#081018</color>
+    <color name="md_inverse_surface">#F2F5FF</color>
+    <color name="md_inverse_on_surface">#0A0C14</color>
+
+    <!-- Brand hero: gradient top -> bottom, dark in every mode. -->
+    <color name="hero_text">#F2F5FF</color>
+    <color name="hero_text_dim">#9AA6C3</color>
+
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_root"
+        android:title="@string/action_root"
+        android:contentDescription="@string/action_root"
+        app:actionLayout="@layout/action_root_pill"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_help"
+        android:title="@string/action_help"
+        android:contentDescription="@string/action_help"
+        app:actionLayout="@layout/action_icon_help"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_theme"
+        android:title="@string/action_theme"
+        android:contentDescription="@string/action_theme"
+        app:actionLayout="@layout/action_icon_theme"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_refresh_updates"
+        android:icon="@drawable/ic_refresh"
+        android:title="@string/action_check_updates"
+        android:contentDescription="@string/action_check_updates"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/action_search"
+        android:contentDescription="@string/action_search"
+        app:showAsAction="ifRoom" />
+</menu>

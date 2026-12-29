@@ -1,0 +1,20 @@
+Unbolt Hub is a local-first control panel for Android. It shows what your phone actually is, launches the Unbolt tools you already use, and gives you a small hardware playground that works without an account or a network connection.
+
+Device dashboard: model, Android and One UI version, build, security patch, storage, memory, battery, root status and verified-boot status. Everything on the dashboard is read on-device.
+
+Playground: nine toys built from hardware you already own.
+- Tilt Maze uses the accelerometer. Tilt the phone to roll the ball through a maze; the timer starts on your first tilt.
+- Field reads the magnetometer and shows a live field gauge with a baseline you can calibrate away from metal.
+- Pulse estimates heart rate from tiny brightness changes in camera frames while the torch is on. It is an experimental wellness toy, not a medical device.
+- Buzz is a four-track, eight-step haptic sequencer with starter presets. Build a loop and feel it through the phone's vibration motor.
+- Gravity is a tiny physics sandbox. Tilt to change the pull, rotate the phone to stir the glowing orbs, drag to throw them, and switch between Earth, Moon, Zero, Orbit and Reverse.
+- Reaction is a random-delay reaction timer with a local best time and false-start detection.
+- Rhythm is a repeat-the-pattern game with a local best round.
+- Plasma is a touch-driven particle cloud. Pull it with your finger and release to fire a shockwave.
+- Sandbox is a falling-sand simulation. Pour grains with your finger and wipe them away with two fingers.
+
+Camera access is requested only when you start Pulse. Frames are processed on-device and are never saved or uploaded. If a phone lacks a sensor, camera flash or vibrator, that toy is marked unavailable and the rest of the app still works.
+
+Tools and updates: launch installed Unbolt apps, open download pages, and check the public version manifest only when you tap the check button. There are no analytics, no accounts and no automatic uploads.
+
+Unbolt Hub is free software under GPL-3.0-or-later. Source and issue tracker are on Codeberg.

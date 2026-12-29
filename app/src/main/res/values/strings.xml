@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright 2026, Unbolt Inc.
+-->
+
+<resources>
+    <string name="app_name">Unbolt Hub</string>
+    <string name="site_web_desc">Embedded site content</string>
+    <string name="site_web_unavailable">The website view needs Android WebView, which is not available on this device.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="appearance_eyebrow">APPEARANCE</string>
+    <string name="appearance_icon_title">App icon</string>
+    <string name="appearance_icon_desc">The launcher icon for this app. It applies immediately and the choice survives restarts.</string>
+    <string name="appearance_icon_original">Original</string>
+    <string name="appearance_icon_mint">Mint</string>
+    <string name="appearance_icon_lava">Lava</string>
+    <string name="appearance_icon_mono">Mono</string>
+    <string name="appearance_icon_active">ACTIVE</string>
+    <string name="appearance_icon_tap">TAP TO USE</string>
+    <string name="appearance_themes_title">Theme</string>
+    <string name="appearance_themes_desc">Nine full themes for the app itself. A picked accent stays on top.</string>
+    <string name="appearance_corner_title">Corner radius</string>
+    <string name="appearance_corner_value">%1$d px</string>
+    <string name="appearance_corner_desc">Saved per theme — each theme remembers its own shape.</string>
+    <string name="appearance_accent_title">PolyQon accent</string>
+    <string name="appearance_accent_desc">Changes the app\'s buttons and highlights, not the phone\'s colours.</string>
+    <string name="appearance_motion_title">Motion profile</string>
+    <string name="appearance_motion_auto">Auto (recommended)</string>
+    <string name="appearance_motion_full">Full motion</string>
+    <string name="appearance_motion_balanced">Balanced</string>
+    <string name="appearance_motion_reduced">Reduced motion</string>
+    <string name="appearance_apply">Apply</string>
+    <string name="appearance_reset">Reset</string>
+    <string name="appearance_footer">Unbolt Hub v%1$s · Unbolt Inc.</string>
+    <string name="appearance_footer_licence">tools, forged open · GPL-3.0</string>
+    <string name="appearance_preview_title">Preview</string>
+    <string name="appearance_preview_headline">Unbolt Hub</string>
+    <string name="appearance_preview_sub">This is how a card reads in the selected skin.</string>
+    <string name="appearance_chip_selected">Selected</string>
+    <string name="appearance_chip_action">Action</string>
+    <string name="appearance_theme_title">Theme</string>
+    <string name="appearance_theme_desc">Dark, light, or follow the phone.</string>
+    <string name="appearance_system">System</string>
+    <string name="appearance_light">Light</string>
+    <string name="appearance_dark">Dark</string>
+    <string name="my_appearance_palette_title">Suite palette</string>
+    <string name="my_appearance_palette_desc">The same six skins the rest of the suite ships.</string>
+    <!-- Update badge on a Toolbox card, shown only when the published build is newer. -->
+    <string name="tool_update">UPDATE %1$s</string>
+    <string name="more_dev_mode_title">Developer mode</string>
+    <string name="more_dev_mode_desc">Turns on the pack system: .ubpack files from Unpaq can restyle this app, and the pack bridge answers the site. Packs still come from Unpaq.</string>
+    <string name="more_dev_import">Import .ubpack…</string>
+    <string name="more_dev_on">Developer mode on — pack import enabled.</string>
+    <string name="more_dev_off">Developer mode off — packs are ignored.</string>
+    <string name="nav_appearance">Appearance</string>
+    <string name="subtitle_appearance">Theme, colour, motion and shape.</string>
+    <string name="nav_playground">Playground</string>
+    <string name="nav_tools">Toolbox</string>
+    <string name="nav_updates">Updates</string>
+    <string name="nav_more">More</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_blcheck">BL checker</string>
+    <string name="subtitle_home">This phone at a glance</string>
+    <string name="subtitle_playground">Five offline sensor toys</string>
+    <string name="subtitle_tools">Open or get each tool</string>
+    <string name="subtitle_updates">Versions and downloads</string>
+    <string name="subtitle_more">Activity, settings and help</string>
+    <string name="subtitle_activity">Recent actions on this phone</string>
+    <string name="subtitle_settings">View, help, appearance and about</string>
+    <string name="subtitle_blcheck">Samsung toolsfv check, read-only</string>
+
+    <!-- Actions -->
+    <string name="action_search">Search</string>
+    <string name="action_help">Help</string>
+    <string name="action_theme">Light or dark</string>
+    <string name="action_root">Root status</string>
+    <string name="action_back">Back</string>
+    <string name="action_back_more">Back to More</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_open">Open</string>
+    <string name="action_check_updates">Check for updates</string>
+    <string name="action_copy_info">Copy device info</string>
+    <string name="action_share_diagnostics">Share device report</string>
+    <string name="action_refresh_palette">Refresh colours</string>
+    <string name="action_clear_activity">Clear activity</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="action_home_settings">Home settings</string>
+    <string name="action_open_lab">Open Module Lab</string>
+    <string name="action_app_info">App info</string>
+    <string name="action_open_manager">Open LSPosed</string>
+    <string name="action_module_info">Add-on details</string>
+    <string name="action_get_tool">Get %1$s</string>
+    <string name="device_title">%1$s %2$s</string>
+    <string name="action_get_module">Get add-on</string>
+    <string name="action_open_downloads">View downloads</string>
+    <string name="action_download_apk">Download APK</string>
+    <string name="action_download_deb">Download DEB</string>
+
+    <!-- Home -->
+    <string name="home_loading">Reading device…</string>
+    <string name="home_error_title">Couldn\'t read this device</string>
+    <string name="home_error_body">Some values are unavailable. Try again.</string>
+    <string name="label_model">Model</string>
+    <string name="label_device">Device</string>
+    <string name="label_android">Android</string>
+    <string name="label_oneui">One UI</string>
+    <string name="label_build">Build</string>
+    <string name="label_security">Security patch</string>
+    <string name="label_fingerprint">Build fingerprint</string>
+    <string name="label_abi">Processor type</string>
+    <string name="label_storage">Storage</string>
+    <string name="label_memory">Memory (RAM)</string>
+    <string name="label_battery">Battery</string>
+    <string name="label_root">Root</string>
+    <string name="label_bootloader">Bootloader</string>
+    <string name="label_battery_health">Battery health</string>
+    <string name="label_battery_cycles">Charge cycles</string>
+    <string name="label_battery_temperature">Battery temperature</string>
+    <string name="label_battery_power_draw">Voltage / current</string>
+    <string name="label_battery_watts">Power draw</string>
+    <string name="label_battery_charge_counter">Charge counter</string>
+    <string name="label_battery_thermal">Thermal status</string>
+    <string name="label_battery_state">Battery state</string>
+    <string name="battery_health_value">%1$d%% of design capacity · %2$s</string>
+    <string name="battery_health_hidden">Not exposed by this build</string>
+    <string name="battery_headroom_value">headroom %1$s</string>
+    <string name="root_detected">Detected</string>
+    <string name="root_not_detected">Not detected</string>
+    <string name="hero_android">Android %1$s</string>
+    <string name="hero_build">Build %1$s</string>
+    <string name="storage_free_of">%1$s free of %2$s</string>
+    <string name="memory_free_of">%1$s free of %2$s</string>
+    <string name="battery_charging">%1$d%% · charging</string>
+    <string name="battery_level">%1$d%%</string>
+    <string name="battery_unknown">Battery unavailable</string>
+
+    <!-- Getting started, modes and disclosure -->
+    <string name="home_device_details">Device details</string>
+    <string name="home_device_summary">%1$s · Android %2$s · root %3$s</string>
+    <string name="mode_simple">Simple</string>
+    <string name="mode_advanced">Advanced</string>
+    <string name="settings_section_display">Display</string>
+    <string name="settings_section_device">Device and data</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_nav_hint">Pick a section. Each one opens in place — nothing here
+        changes your device until you choose it.</string>
+    <string name="mode_title">Choose your view</string>
+    <string name="mode_desc">Simple keeps the main path. Advanced shows every card and control.</string>
+    <string name="mode_summary_simple">Simple view · advanced controls are hidden.</string>
+    <string name="mode_summary_advanced">Advanced view · every control is visible.</string>
+    <string name="mode_simple_on">Simple view on</string>
+    <string name="mode_advanced_on">Advanced view on</string>
+    <string name="disclosure_expanded">Expanded</string>
+    <string name="disclosure_collapsed">Collapsed</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_step_label">%1$d of %2$d</string>
+    <string name="tutorial_step_connect_title">Home is the website</string>
+    <string name="tutorial_step_connect_body">Home shows the live site with its own chrome: the rail, search, and the same downloads as the web. Open the rail from the top-left and everything on getyahrootback.com is one tap away.</string>
+    <string name="tutorial_step_playground_title">Appearance and the Playground</string>
+    <string name="tutorial_step_playground_body">Appearance is where the app is yours: nine themes, an accent, corner radius, motion, and the launcher icon — Original, Mint, Lava or Mono, all the same bolt. The Playground is the other half: nine offline toys that use this phone\'s motion, magnetic, vibration and camera hardware.</string>
+    <string name="tutorial_step_updates_title">Toolbox, Updates and More</string>
+    <string name="tutorial_step_updates_body">Toolbox is what is installed or missing, per tool, with the exact requirement that is unmet. Updates shows the version list: an APK is downloaded, checksum-checked and handed to Android\'s installer, never installed silently. More holds Activity, Settings and Support. Hub otherwise only reads this phone and keeps its own settings. Simple and Advanced live there too, and this tour replays from the ? button.</string>
+    <string name="tutorial_close">Close</string>
+    <string name="tutorial_back">Back</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_done">Done</string>
+    <string name="tutorial_show">Replay tutorial</string>
+    <string name="tutorial_reset">Reset tutorial</string>
+    <string name="tutorial_reset_desc">Show the three steps again from the beginning. This is always available.</string>
+    <string name="tutorial_reset_toast">Tutorial reset</string>
+
+    <!-- Tools -->
+    <string name="tools_filter_hint">Which tools?</string>
+    <string name="tools_filter_all">All tools</string>
+    <string name="tools_filter_phone">Phone apps</string>
+    <string name="tools_filter_desktop">Desktop apps</string>
+    <string name="tools_empty">No tools match this filter.</string>
+    <string name="tools_empty_all">No tools to show. Try reloading the list.</string>
+    <string name="tools_empty_action_all">Show all tools</string>
+    <string name="tools_empty_action_retry">Reload tools</string>
+    <string name="tools_error">Couldn\'t read installed apps. Try again.</string>
+    <string name="tools_installed">Installed %1$s</string>
+    <string name="tools_installed_plain">Installed</string>
+    <string name="tools_not_installed">Not installed</string>
+    <string name="tools_desktop">Desktop app</string>
+
+    <!-- Reaction toy -->
+    <string name="toy_learn_plasma">Hold to pull the plasma toward your finger, drag to stir it, and let go to fire a shockwave through the cloud. Nothing to configure and nothing recorded — just something satisfying to poke.</string>
+    <string name="toy_learn_sand">Drag a finger to pour grains. They pile up, slide off each other and settle. Two fingers wipe the box clean. It is a tiny falling-sand simulation running on the phone; nothing leaves the device.</string>
+    <string name="toy_learn_rhythm">Four pads play a pattern; repeat it back. Every round adds one step, and your best round is kept on this phone. Watch first — the pads light in order, then it is your turn.</string>
+    <string name="toy_learn_reaction">The panel turns green after a random delay — touch it as soon as it does. Hub measures from the colour change to your touch and keeps your best time on this phone. Touching early counts as a false start.</string>
+
+    <!-- Live site data (Updates + Tools): where the manifest came from. -->
+    <string name="site_source_live">Live · %1$s</string>
+    <string name="site_source_saved">Saved · %1$s · offline</string>
+    <string name="site_source_bundled">Bundled · offline</string>
+
+    <!-- Updates -->
+    <string name="updates_latest">Latest %1$s</string>
+    <string name="updates_manifest">Listed %1$s</string>
+    <string name="updates_local">Newer than list</string>
+    <string name="updates_newer">Update available</string>
+    <string name="updates_installed">Installed %1$s</string>
+    <string name="updates_empty">No version data yet. Tap Check for updates to try the online list.</string>
+    <string name="updates_filter_empty">No versions match this filter.</string>
+    <string name="updates_filter_hint">Which versions?</string>
+    <string name="updates_filter_all">All tools</string>
+    <string name="updates_filter_installed">Only installed</string>
+    <string name="updates_filter_newer">Only updates available</string>
+    <string name="updates_footer">APK installs on Android; DEB installs on Linux. Long-press a checksum to copy it. Screens work offline.</string>
+    <string name="updates_play_managed">Updates are delivered by Google Play.</string>
+
+    <!-- Activity -->
+    <string name="activity_subtitle">Recent Hub actions on this phone. Nothing is uploaded.</string>
+    <string name="activity_empty_title">No activity yet</string>
+    <string name="activity_empty_body">Launches, copies and update checks appear here. Open Tools to get started.</string>
+    <string name="activity_empty_action">Open Tools</string>
+    <string name="activity_cleared">Activity cleared</string>
+    <string name="activity_clear_confirm">Clear all activity?</string>
+    <string name="activity_clear_body">This removes the local list. It can\'t be undone.</string>
+
+    <!-- Settings -->
+    <string name="settings_advanced_hint">Data controls are hidden in Simple. Switch to Advanced above to show them.</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_appearance_summary_on">Theme · PolyQon sync on</string>
+    <string name="settings_appearance_summary_off">Theme · PolyQon sync off</string>
+    <string name="settings_appearance_summary_missing">Theme · PolyQon not installed</string>
+    <string name="settings_data_toggle">Copy, share &amp; clear</string>
+    <string name="settings_data_toggle_desc">Device details, reports and the local activity list.</string>
+    <string name="settings_copy_desc">Puts model, Android version, root state and build on the clipboard.</string>
+    <string name="settings_share_desc">Opens your share sheet with the same plain-text report.</string>
+    <string name="settings_clear_desc">Deletes the activity list on this phone. This can\'t be undone.</string>
+    <string name="icon_look_default">Original</string>
+    <string name="icon_look_mint">Mint</string>
+    <string name="icon_look_lava">Lava</string>
+    <string name="icon_look_mono">Mono</string>
+    <string name="icon_look_hint">App icon · one look is active</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_locked">System, light or dark</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_preset">Theme preset</string>
+    <string name="settings_preset_help">Orbit Ice, Obsidian, Paper, Phosphor, Sakura, Abyss, Ember, Moss and Cobalt — the same nine the desktop apps use. Each preset keeps its own corner radius. Applies on top of light or dark.</string>
+    <string name="settings_corner">Corner radius</string>
+    <string name="settings_corner_value">%1$s · %2$d dp</string>
+    <string name="settings_preset_current">Preset: %1$s</string>
+    <string name="settings_preset_applied">%1$s applied</string>
+    <string name="preset_orbit">Orbit Ice</string>
+    <string name="preset_obsidian">Obsidian</string>
+    <string name="preset_paper">Paper</string>
+    <string name="preset_phosphor">Phosphor</string>
+    <string name="preset_sakura">Sakura</string>
+    <string name="preset_abyss">Abyss</string>
+    <string name="preset_ember">Ember</string>
+    <string name="preset_moss">Moss</string>
+    <string name="preset_cobalt">Cobalt</string>
+
+    <!-- Manager accent schemes -->
+    <string name="accent_scheme_label">Accent scheme</string>
+    <string name="accent_scheme_value">%1$s: %2$s</string>
+    <string name="accent_preset">Preset</string>
+    <string name="accent_polyqon">PolyQon</string>
+    <string name="accent_ocean">Ocean</string>
+    <string name="accent_sunset">Sunset</string>
+    <string name="accent_emerald">Emerald</string>
+    <string name="accent_bubblegum">Bubblegum</string>
+    <string name="accent_midnight">Midnight</string>
+    <string name="accent_aurora">Aurora</string>
+    <string name="accent_cyan">Cyan</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_lime">Lime</string>
+    <string name="accent_amber">Amber</string>
+    <string name="accent_violet">Violet</string>
+
+    <!-- Appearance customisation -->
+    <string name="glow_sweep_label">Glow sweep</string>
+
+    <string name="settings_dynamic">Dynamic colour</string>
+    <string name="settings_dynamic_desc">Use the wallpaper palette on Android 12+.</string>
+    <string name="settings_dynamic_unavailable">Requires Android 12 or newer.</string>
+    <string name="settings_polyqon">Borrow PolyQon colours</string>
+    <string name="settings_polyqon_desc">Reads PolyQon\'s palette and tints Hub\'s buttons and accents. Read-only.</string>
+    <string name="settings_polyqon_status_on">Synced · %1$s</string>
+    <string name="settings_polyqon_status_off">Off</string>
+    <string name="settings_polyqon_status_missing">Waiting for PolyQon</string>
+    <string name="settings_about_title">About Unbolt Hub</string>
+    <string name="settings_about_summary">Version %1$s · website and licences</string>
+    <string name="settings_version">Version %1$s (build %2$d)</string>
+    <string name="settings_package">App ID %1$s</string>
+    <string name="settings_site">Website</string>
+    <string name="settings_downloads">Downloads</string>
+    <string name="settings_licence">Open-source licences</string>
+    <string name="settings_licence_body">Unbolt Hub is free software, licensed GPL-3.0. Source: codeberg.org/getbacktoyahroots/unbolt-hub. Built on AndroidX and Material Components (Apache 2.0); their notices are packaged with the app.</string>
+    <string name="settings_made">Runs on Android 7 and newer. Samsung phones add One UI extras.</string>
+    <string name="settings_sync_on">PolyQon sync enabled</string>
+    <string name="settings_sync_off">PolyQon sync disabled</string>
+    <string name="settings_palette_refreshed">Colours refreshed</string>
+    <string name="settings_palette_missing">PolyQon palette not available</string>
+    <string name="settings_dynamic_on">Dynamic colour enabled</string>
+    <string name="settings_dynamic_off">Dynamic colour disabled</string>
+
+    <!-- More -->
+    <string name="more_appearance_title">Appearance</string>
+    <string name="more_appearance_desc">Theme, colour, motion and shape</string>
+    <string name="more_activity_title">Activity</string>
+    <string name="more_settings_title">Settings</string>
+    <string name="more_search_title">Search everything</string>
+    <string name="more_search_desc">Find any screen, setting, tool or toy by name.</string>
+    <string name="more_haptics_title">Haptic feedback</string>
+    <string name="more_haptics_test">Test haptics</string>
+    <string name="more_haptics_intensity">Intensity: %1$d%%</string>
+    <string name="more_haptics_desc">Precise ticks, clicks and a double-tap on success.</string>
+    <string name="more_version">Unbolt Hub %1$s · build %2$d</string>
+    <string name="more_blcheck_title">Samsung BL unlock checker</string>
+    <string name="more_blcheck_desc">Read-only toolsfv (CVE-2026-25302) check for this phone: patched, candidate or verified.</string>
+    <string name="more_info_desc">Android app + desktop companion · GPL-3.0-or-later</string>
+    <string name="more_info_website">Website</string>
+    <string name="more_info_website_desc">getyahrootback.com</string>
+    <string name="more_info_source">Source</string>
+    <string name="more_info_source_desc">codeberg.org/getbacktoyahroots</string>
+    <string name="more_credits_title">Credits</string>
+    <string name="more_credits_body">What we built\n• The Hub app and its desktop companion\n• Site sync and the offline copy of the wiki\n• The update repository, download verification and suite versions\n• Activity log, search and the Playground toys\n• The Playground sensor toys, all offline\n• The Updates updater: verified SHA-256 downloads, silent root install and Update all\n• The four-look app icon system and the live switcher\n• The shared Unbolt UI system across the suite</string>
+    <string name="more_credits_built_on_title">Built on</string>
+    <string name="more_credits_built_on">AndroidX and Material Components — Apache-2.0.\nPython qrcode — BSD-3-Clause.\nInter and JetBrains Mono — SIL OFL 1.1.</string>
+    <string name="more_credits_legal">Unbolt Hub is GPL-3.0-or-later. “Unbolt”, “Unbolt One”, “Unbolt Home”, “Unbolt Hub”, “Unbolt Manager”, “PolyQon”, “RootForge” and “Orbit” are trademarks of Unbolt Inc. The GPL grants rights to the code only; it grants no trademark rights.</string>
+
+    <!-- Playground -->
+    <string name="playground_screen_title">Playground</string>
+    <string name="playground_subtitle">offline sensor toys</string>
+    <string name="playground_unavailable">Not on this phone</string>
+    <string name="toy_no_accelerometer">no motion sensor</string>
+    <string name="toy_no_magnetometer">no magnetic sensor</string>
+    <string name="toy_no_flash">no camera flash</string>
+    <string name="toy_no_vibrator">no vibration motor</string>
+    <string name="bpm_value">%1$d</string>
+    <string name="playground_unavailable_toast">%1$s isn\'t available on this phone.</string>
+    <string name="playground_log">Opened Playground</string>
+    <string name="toy_log">Opened %1$s</string>
+
+    <string name="toy_help_field">Move slowly near metal. The reading is in µT (microtesla). Set the zero point away from metal to start from 0.</string>
+    <string name="toy_help_pulse">BPM means beats per minute. Place a fingertip over the rear camera and flash. This is an estimate, not a medical reading.</string>
+    <string name="toy_help_buzz">Presets are ready-made patterns. Tempo changes how fast the pattern repeats.</string>
+    <string name="toy_help_gravity">Tilt to change the pull. Drag to throw an orb; tap for a burst. Earth is normal; Zero floats, Orbit circles and Reverse pushes away.</string>
+    <string name="toy_preset_label">Preset pattern</string>
+    <string name="toy_gravity_label">Gravity style</string>
+    <string name="toy_learn_maze">Your phone\'s motion sensor reads gravity. Tilting changes the ball\'s acceleration, and the walls bounce it back. The timer starts on your first tilt.</string>
+    <string name="toy_learn_field">The magnetic sensor measures Earth\'s field, usually around 25–65 µT (microtesla). Magnets and nearby metal distort it; your phone\'s own hinge, speaker or case can raise the zero point. Set the zero point away from metal, then move slowly.</string>
+    <string name="toy_learn_pulse">The camera watches tiny brightness changes as blood moves through your fingertip. It is experimental, not a medical device, and the frames never leave the phone.</string>
+    <string name="toy_learn_buzz">Haptics are timed vibration patterns. Changing amplitude and duration turns one motor into four different instruments. Build a loop and feel it.</string>
+    <string name="toy_learn_gravity">The motion sensor reads gravity and the rotation sensor reads turning. Tilt to change the pull, rotate the phone to stir the orbs, and drag across the arena to throw them. Tap for a burst.</string>
+    <string name="gravity_mode_earth">Earth</string>
+    <string name="gravity_mode_moon">Moon</string>
+    <string name="gravity_mode_zero">Zero</string>
+    <string name="gravity_mode_orbit">Orbit</string>
+    <string name="gravity_mode_reverse">Reverse</string>
+    <string name="action_reset">Reset</string>
+
+    <string name="action_new_maze">New maze</string>
+    <string name="action_calibrate">Set zero point</string>
+    <string name="action_sound_on">Sound on</string>
+    <string name="action_sound_off">Sound off</string>
+    <string name="action_play">Play</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_clear_pattern">Clear</string>
+    <string name="action_start_reading">Start reading</string>
+    <string name="action_stop_reading">Stop reading</string>
+    <string name="action_allow_camera">Allow camera</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_tempo">Tempo</string>
+    <string name="action_how_it_works">How it works</string>
+    <string name="buzz_preset_starter">Starter</string>
+    <string name="buzz_preset_four">Four floor</string>
+    <string name="buzz_preset_heart">Heartbeat</string>
+    <string name="buzz_preset_sparse">Sparse</string>
+    <string name="pulse_permission_body">Camera access is needed to read your pulse. Frames are processed on-device and are never saved or uploaded.</string>
+    <string name="pulse_ready">Ready · place a fingertip over the rear lens and flash.</string>
+    <string name="pulse_permission_denied">Camera access was denied. You can enable it in Settings when you want to use Pulse.</string>
+    <string name="toy_unavailable_body">This phone does not expose the hardware this toy needs. Everything else in the Playground still works.</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search screens, tools, settings and toys</string>
+    <string name="search_title">Search</string>
+    <string name="search_help">Results open the screen, setting or tool. Type a few letters.</string>
+    <string name="search_no_results">Nothing matches “%1$s”.</string>
+    <string name="search_clear">Clear search</string>
+    <string name="entry_home">Device status and quick start</string>
+    <string name="entry_tools">Open or install each app</string>
+    <string name="entry_updates">Version list and downloads</string>
+    <string name="entry_activity">Recent Hub actions</string>
+    <string name="entry_settings">View, appearance, privacy and about</string>
+    <string name="entry_more">Activity, settings and help</string>
+    <string name="entry_theme">Theme (system, light, dark)</string>
+    <string name="entry_mode">Simple or advanced view</string>
+    <string name="entry_tutorial">Show tutorial</string>
+    <string name="entry_reset_tutorial">Reset tutorial</string>
+    <string name="entry_polyqon">PolyQon accent colours</string>
+    <string name="entry_copy">Copy device info</string>
+    <string name="entry_share">Share device report</string>
+    <string name="entry_clear">Clear activity</string>
+    <string name="entry_check">Check for updates</string>
+    <string name="entry_refresh">Refresh device info</string>
+    <string name="entry_website">Website</string>
+    <string name="entry_downloads">Downloads</string>
+    <string name="entry_playground">Playground</string>
+    <string name="entry_playground_sub">Tilt Maze, Field, Pulse, Buzz, Gravity, Reaction and Rhythm</string>
+    <string name="entry_maze">Tilt Maze</string>
+    <string name="entry_maze_sub">Tilt to roll a ball through a maze</string>
+    <string name="entry_field">Field</string>
+    <string name="entry_field_sub">See magnetic fields around you</string>
+    <string name="entry_pulse">Pulse</string>
+    <string name="entry_pulse_sub">Estimate heart rate with the camera</string>
+    <string name="entry_buzz">Buzz</string>
+    <string name="entry_buzz_sub">Build vibration patterns</string>
+    <string name="entry_gravity">Gravity</string>
+    <string name="entry_gravity_sub">Throw glowing orbs around a gravity well</string>
+
+    <string name="toast_no_link">No app can open that link</string>
+    <string name="toast_copied">Copied</string>
+    <string name="update_hash_copied">Checksum copied</string>
+    <string name="update_hash_value">Checksum %1$s…</string>
+    <string name="update_hash_help">Long-press the checksum to copy it.</string>
+    <string name="settings_motion_title">Motion</string>
+    <string name="settings_motion">Motion profile</string>
+    <string name="settings_motion_value">%1$s: %2$s</string>
+    <string name="settings_motion_auto">Auto (recommended)</string>
+
+    <!-- Calm layout pass: purpose lines and compact rows -->
+    <string name="home_hero_eyebrow">WELCOME</string>
+    <string name="home_hero_title">Make your phone yours.</string>
+    <string name="root_pill_label">Root</string>
+    <string name="root_pill_none">No root</string>
+    <string name="root_pill_checking">checking…</string>
+    <string name="home_purpose">This phone at a glance.</string>
+    <string name="playground_purpose">Offline toys for this phone\'s sensors.</string>
+    <string name="tools_purpose">Everything the suite installs on this phone. Tap to open; long-press for details.</string>
+    <string name="updates_purpose">Installed versions and downloads.</string>
+
+    <!-- Suite updater rows (Updates tab) -->
+    <string name="suite_update">Update</string>
+    <string name="suite_install">Install</string>
+    <string name="suite_open">Open</string>
+    <string name="suite_notes">Notes</string>
+    <string name="suite_state_update">Update available</string>
+    <string name="suite_state_missing">Not installed</string>
+    <string name="suite_state_newer">Newer here</string>
+    <string name="suite_state_current">Up to date</string>
+    <string name="suite_versions_both">Installed %1$s · latest %2$s</string>
+    <string name="suite_versions_latest">Not installed · latest %1$s</string>
+    <string name="suite_artefact">APK %1$s · SHA-256 %2$s…</string>
+    <string name="suite_file">File %1$s</string>
+    <string name="suite_update_all">Update all</string>
+    <string name="suite_summary_current">%1$d apps · all up to date</string>
+    <string name="suite_summary_updates">%1$d of %2$d apps have an update</string>
+    <string name="suite_summary_title">Update all</string>
+    <string name="suite_summary_done">Updated %1$d · already current %2$d · failed %3$d.</string>
+    <string name="suite_all_current">Every app is up to date.</string>
+    <string name="suite_checking">Checking the site…</string>
+    <string name="suite_stage_start">Starting…</string>
+    <string name="suite_no_notes">The manifest publishes no notes for this build.</string>
+    <string name="suite_source_failed">%1$s — the last check failed</string>
+    <string name="more_purpose">Activity, settings and help.</string>
+    <string name="settings_purpose">View, appearance, data and about.</string>
+    <string name="settings_purpose_simple">Appearance, data and about.</string>
+    <string name="hero_share">Share report</string>
+    <string name="hero_copy">Copy</string>
+    <string name="hero_checks">All checks</string>
+    <string name="hero_checks_summary">Storage · Memory · Battery</string>
+    <string name="home_playground_summary">Nine offline toys, no network needed</string>
+    <string name="home_aurora_note">Everything here is read on-device.</string>
+    <string name="advanced_disclosure">Advanced</string>
+    <string name="more_advanced_card_desc">Search and extra detail.</string>
+    <string name="tour_replay_desc">Replay the three-step tour.</string>
+    <string name="settings_motion_full">Full</string>
+    <string name="settings_motion_balanced">Balanced</string>
+    <string name="settings_motion_reduced">Reduced</string>
+
+    <!-- Suite sync (Tools cards): what talks to what, and what to do when it does not. -->
+    <string name="sync_pill_synced">SYNCED</string>
+    <string name="sync_pill_check">CHECK</string>
+    <string name="sync_pill_missing">MISSING</string>
+    <string name="sync_pill_desktop">DESKTOP</string>
+    <string name="sync_issue_not_installed">Not installed, so nothing can talk to it yet.</string>
+    <string name="sync_fix_not_installed">Tap the card to install it.</string>
+    <string name="sync_issue_polyqon_no_provider">PolyQon has no theme link on this phone.</string>
+    <string name="sync_fix_polyqon_update">Open PolyQon once, or update it from the card.</string>
+    <string name="sync_issue_polyqon_no_row">PolyQon answered, but sent no theme data.</string>
+    <string name="sync_fix_polyqon_open">Open PolyQon, apply one look, then check again.</string>
+    <string name="sync_issue_polyqon_permission">Hub is not allowed to read PolyQon\'s theme link.</string>
+    <string name="sync_fix_polyqon_permission">Reinstall Hub from the same suite build as PolyQon.</string>
+    <string name="sync_issue_polyqon_admin">PolyQon device admin is off.</string>
+    <string name="sync_fix_polyqon_admin">PolyQon → More → Device admin → Activate.</string>
+    <string name="sync_issue_polyqon_overlay">PolyQon cannot draw over other apps.</string>
+    <string name="sync_fix_polyqon_overlay">Settings → Apps → PolyQon → Display over other apps → Allow.</string>
+    <string name="sync_issue_no_lsposed">The Xposed module has no hook framework to load it.</string>
+    <string name="sync_fix_no_lsposed">Install Vector (the LSPosed fork), then enable the module in it.</string>
+    <string name="sync_issue_no_root">No root shell, so Manager cannot change anything.</string>
+    <string name="sync_fix_no_root">Root the phone with RootForge, then reopen Manager.</string>
+    <string name="sync_issue_not_default_home">Home app is %1$s, not Unbolt Home.</string>
+    <string name="sync_fix_not_default_home">Settings → Apps → Default apps → Home app → Unbolt Home.</string>
+    <string name="sync_issue_unknown">The check failed: %1$s</string>
+    <string name="sync_fix_unknown">Open the app once, then check again.</string>
+    <string name="tool_open">Open</string>
+</resources>
